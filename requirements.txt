@@ -1,0 +1,12 @@
+fastembed
+huggingface_hub
+langchain
+langchain_community
+playwright
+chromadb
+beautifulsoup4
+openai
+python-dotenv
+pypdf
+langchain-ollama
+langchain-chroma
