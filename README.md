@@ -1,5 +1,5 @@
-# RAG-TEST
-RAG test for Palm. Script for getting statuses of CA businesses and test of document retrieval, ingression, and generation.
+# Local RAG pipeline
+A local retrieval-augmented generation (RAG) test: document ingestion, retrieval and generation, plus a script that looks up California business statuses.
 
 
 # 🧠 RAG Test with LangChain + Ollama + ChromaDB
